@@ -16,7 +16,6 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Services & Products | NAFI Solutions",
     description: "Explore our flagship platforms and full range of digital services.",
-    images: [{ url: "/og-image.png", width: 1200, height: 630 }],
   },
 };
 
@@ -54,7 +53,7 @@ const proprietaryProducts = [
 ];
 
 const techStack = [
-  { group: "Frontend", items: ["React", "Next.js", "Flutter"] },
+  { group: "Frontend", items: ["React", "Next.js", "TypeScript"] },
   { group: "Backend", items: ["Node.js", "Python", "Django"] },
   { group: "Database", items: ["PostgreSQL", "MongoDB", "MySQL"] },
   { group: "Cloud", items: ["AWS", "Azure", "Google Cloud"] },
@@ -93,10 +92,11 @@ export default function ServicesPage() {
               const Icon = product.icon;
               return (
                 <FadeInView key={product.name}>
-                  <Card className="p-8 md:p-10 h-full border-[var(--color-border-brand)] hover:border-[var(--color-brand)] transition-all duration-300 flex flex-col justify-between">
-                    <div>
-                      <div className="flex items-center justify-between gap-4 mb-6">
-                        <div className="w-12 h-12 rounded-[var(--radius-sm)] bg-[rgba(79,126,247,0.12)] border border-[var(--color-border-brand)] flex items-center justify-center text-[var(--color-brand)] shrink-0">
+                  <div id={product.name.toLowerCase()} className="scroll-mt-24 h-full">
+                    <Card className="p-8 md:p-10 h-full border-[var(--color-border-brand)] hover:border-[var(--color-brand)] transition-all duration-300 flex flex-col justify-between">
+                      <div>
+                        <div className="flex items-center justify-between gap-4 mb-6">
+                          <div className="w-12 h-12 rounded-[var(--radius-sm)] bg-[rgba(34,197,139,0.1)] border border-[var(--color-border-brand)] flex items-center justify-center text-[var(--color-brand)] shrink-0">
                           <Icon className="w-6 h-6" />
                         </div>
                         <span className="px-3 py-1 rounded-full text-xs font-mono font-medium bg-[rgba(52,211,153,0.1)] text-[var(--color-success)] border border-[rgba(52,211,153,0.2)] text-right">
@@ -131,12 +131,13 @@ export default function ServicesPage() {
 
                     <Link
                       href="/contact"
-                      className="inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-[var(--radius-sm)] bg-[var(--color-bg-elevated)] hover:bg-[var(--color-brand)] text-[var(--color-text-primary)] hover:text-white border border-[var(--color-border)] hover:border-transparent text-sm font-medium transition-all duration-200"
+                      className="inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-[var(--radius-sm)] bg-[var(--color-bg-elevated)] hover:bg-[var(--color-brand)] text-[var(--color-text-primary)] hover:text-[#090D0B] border border-[var(--color-border)] hover:border-transparent text-sm font-semibold transition-all duration-200"
                     >
                       Request a Demo for {product.name}
                       <ArrowRight className="w-4 h-4" />
                     </Link>
                   </Card>
+                  </div>
                 </FadeInView>
               );
             })}

@@ -13,7 +13,6 @@ export const metadata: Metadata = {
     title: "Contact | NAFI Solutions",
     description:
       "Get in touch with NAFI Solutions. Request a free consultation or ask about our services.",
-    images: [{ url: "/og-image.png", width: 1200, height: 630 }],
   },
 };
 
@@ -85,7 +84,7 @@ export default function ContactPage() {
                       key={label}
                       className="flex items-start gap-4 p-5 rounded-[var(--radius-md)] bg-[var(--color-bg-surface)] border border-[var(--color-border)] hover:border-[var(--color-border-brand)] transition-colors duration-300"
                     >
-                      <div className="w-10 h-10 rounded-[var(--radius-sm)] bg-[rgba(79,126,247,0.08)] border border-[var(--color-border-brand)] flex items-center justify-center text-[var(--color-brand)] shrink-0">
+                      <div className="w-10 h-10 rounded-[var(--radius-sm)] bg-[rgba(34,197,139,0.08)] border border-[var(--color-border-brand)] flex items-center justify-center text-[var(--color-brand)] shrink-0">
                         <Icon className="w-4 h-4" />
                       </div>
                       <div>

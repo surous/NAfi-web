@@ -19,7 +19,7 @@ export const fallbackTestimonials: Testimonial[] = [
     clientName: "Extreme Gym Management",
     role: "Leadership Team",
     company: "Extreme Gym",
-    quote: "Partnering with NAFI Solutions helped streamline our operations and elevate our digital brand. Their responsiveness, technical expertise, and dedicated support made all the difference.",
+    quote: "NAFI Solutions elevated Extreme Gym with a modern digital platform and streamlined our day-to-day operations.",
     rating: 5,
   },
 ];

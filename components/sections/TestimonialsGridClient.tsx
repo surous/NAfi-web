@@ -40,6 +40,7 @@ const caseResults = [
     tag: "Flagship Product • Live at Extreme Gym",
     problem: "Gyms and fitness centers deal with manual membership tracking, lost attendance records, subscription renewals, and disjointed communication.",
     solution: "A high-performance management platform designed by NAFI Solutions and deployed at Extreme Gym, powering membership tracking, daily check-ins, and operations.",
+    resultsLabel: "Delivered Results",
     results: [
       "Currently deployed and powering live operations at Extreme Gym",
       "Automated member management and renewal tracking",
@@ -48,9 +49,10 @@ const caseResults = [
   },
   {
     title: "EDUCORE — School Management System",
-    tag: "Proprietary Product • Education",
+    tag: "Proprietary Product • Ready for Deployment",
     problem: "Educational institutions struggle with fragmented paper records, manual grade compilation, attendance tracking, and delayed parent communications.",
     solution: "A modern, unified school management platform connecting administration, teachers, students, and parents in one seamless digital ecosystem.",
+    resultsLabel: "Key Capabilities",
     results: [
       "Centralized student records, attendance, and grading modules",
       "Real-time communication and parent portal capabilities",
@@ -93,7 +95,7 @@ export function CaseResultsGrid() {
               </div>
               <div className="mt-auto pt-5 border-t border-[var(--color-border)]">
                 <p className="text-xs font-mono text-[var(--color-success)] uppercase tracking-wider mb-3">
-                  Delivered Results
+                  {cr.resultsLabel}
                 </p>
                 <ul className="space-y-2">
                   {cr.results.map((r) => (

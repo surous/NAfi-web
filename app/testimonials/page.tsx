@@ -13,7 +13,6 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Testimonials | NAFI Solutions",
     description: "Real feedback from organizations we've helped grow and transform.",
-    images: [{ url: "/og-image.png", width: 1200, height: 630 }],
   },
 };
 

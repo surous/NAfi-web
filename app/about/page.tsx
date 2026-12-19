@@ -15,7 +15,6 @@ export const metadata: Metadata = {
     title: "About Us | NAFI Solutions",
     description:
       "Learn the story behind NAFI Solutions — our mission, vision, values, and the team dedicated to smart digital solutions.",
-    images: [{ url: "/og-image.png", width: 1200, height: 630 }],
   },
 };
 
@@ -36,7 +35,7 @@ export default function AboutPage() {
                 Our Story
               </p>
               <h2 className="text-3xl md:text-4xl font-extrabold font-heading text-[var(--color-text-primary)] tracking-tight leading-[1.15] mb-8">
-                Our Story
+                Building Practical Systems That Last
               </h2>
             </FadeInView>
 
@@ -55,7 +54,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <FadeInView direction="left">
               <Card className="p-8 h-full hover:border-[var(--color-border-brand)]">
-                <div className="w-12 h-12 rounded-[var(--radius-sm)] bg-[rgba(79,126,247,0.06)] border border-[var(--color-border-brand)] flex items-center justify-center text-[var(--color-brand)] mb-6">
+                <div className="w-12 h-12 rounded-[var(--radius-sm)] bg-[rgba(34,197,139,0.08)] border border-[var(--color-border-brand)] flex items-center justify-center text-[var(--color-brand)] mb-6">
                   <Target className="w-6 h-6" />
                 </div>
                 <h3 className="text-xl font-bold font-heading text-[var(--color-text-primary)] mb-4">
@@ -69,7 +68,7 @@ export default function AboutPage() {
 
             <FadeInView direction="right" delay={0.1}>
               <Card className="p-8 h-full hover:border-[var(--color-border-brand)]">
-                <div className="w-12 h-12 rounded-[var(--radius-sm)] bg-[rgba(124,92,252,0.06)] border border-[rgba(124,92,252,0.25)] flex items-center justify-center text-[var(--color-accent)] mb-6">
+                <div className="w-12 h-12 rounded-[var(--radius-sm)] bg-[rgba(52,211,153,0.08)] border border-[rgba(52,211,153,0.25)] flex items-center justify-center text-[var(--color-accent)] mb-6">
                   <Eye className="w-6 h-6" />
                 </div>
                 <h3 className="text-xl font-bold font-heading text-[var(--color-text-primary)] mb-4">

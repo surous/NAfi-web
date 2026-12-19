@@ -127,7 +127,7 @@ export default function ServicesTabs() {
               onClick={() => setActiveCategory(cat)}
               className={`px-4 py-1.5 rounded-full text-xs font-mono font-medium uppercase tracking-wider border transition-all duration-200 cursor-pointer ${
                 activeCategory === cat
-                  ? "bg-[var(--color-brand)] text-white border-[var(--color-brand)]"
+                  ? "bg-[var(--color-brand)] text-[#090D0B] border-[var(--color-brand)] font-semibold"
                   : "bg-transparent text-[var(--color-text-secondary)] border-[var(--color-border)] hover:border-[var(--color-border-brand)] hover:text-[var(--color-text-primary)]"
               }`}
             >
