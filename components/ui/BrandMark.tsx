@@ -10,7 +10,7 @@ export default function BrandMark({ className = "" }: BrandMarkProps) {
   return (
     <span className={cn("inline-flex items-center gap-2.5 select-none", className)}>
       <span
-        className="w-8 h-8 rounded-[8px] bg-[var(--color-brand)] flex items-center justify-center shrink-0 shadow-sm p-1"
+        className="w-9 h-9 rounded-[9px] bg-[var(--color-brand)] flex items-center justify-center shrink-0 shadow-sm p-1.5"
         aria-hidden="true"
       >
         <Image
@@ -18,7 +18,8 @@ export default function BrandMark({ className = "" }: BrandMarkProps) {
           alt=""
           width={24}
           height={18}
-          className="w-6 h-auto object-contain"
+          unoptimized
+          className="w-full h-auto object-contain"
           priority
         />
       </span>
