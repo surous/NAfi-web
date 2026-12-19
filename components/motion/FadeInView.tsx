@@ -37,7 +37,7 @@ export default function FadeInView({
   return (
     <motion.div
       className={className}
-      initial={{ opacity: 0, ...initialOffset }}
+      initial={{ opacity: 1, ...initialOffset }}
       whileInView={{ opacity: 1, x: 0, y: 0 }}
       viewport={{ once: true, amount: "some" }}
       transition={{

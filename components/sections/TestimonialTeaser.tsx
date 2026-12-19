@@ -22,7 +22,7 @@ export default function TestimonialTeaser() {
               />
             </svg>
 
-            <blockquote className="text-2xl sm:text-3xl font-bold font-heading leading-[1.3] tracking-tight text-[var(--color-text-dark)] mb-6">
+            <blockquote className="text-2xl sm:text-3xl font-bold font-heading leading-[1.3] tracking-tight text-[var(--color-text-dark)] mb-6 text-balance">
               NAFI Solutions elevated Extreme Gym with a modern digital platform
               and streamlined our day-to-day operations.
             </blockquote>

@@ -21,11 +21,11 @@ export default function StaggerContainer({
   }
 
   const containerVariants = {
-    hidden: { opacity: 0 },
+    hidden: { opacity: 1 },
     show: {
       opacity: 1,
       transition: {
-        staggerChildren: 0.1,
+        staggerChildren: 0.08,
         delayChildren: delay,
       },
     },
@@ -46,12 +46,12 @@ export default function StaggerContainer({
 
 // Re-export standard item variants for easy reuse
 export const staggerItemVariants = {
-  hidden: { opacity: 0, y: 20 },
+  hidden: { opacity: 1, y: 12 },
   show: {
     opacity: 1,
     y: 0,
     transition: {
-      duration: 0.5,
+      duration: 0.4,
       ease: "easeOut" as const,
     },
   },

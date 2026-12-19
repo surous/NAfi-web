@@ -102,9 +102,9 @@ export default function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={shouldReduceMotion ? { opacity: 0 } : { opacity: 0, height: 0 }}
             transition={{ duration: 0.2, ease: "easeInOut" }}
-            className="md:hidden bg-[rgba(9,13,11,0.97)] backdrop-blur-md border-b border-[var(--color-border)] overflow-hidden"
+            className="md:hidden bg-[rgba(9,13,11,0.98)] backdrop-blur-md border-b border-[var(--color-border)] shadow-2xl overflow-hidden"
           >
-            <div className="max-w-[var(--content-max-width)] mx-auto px-6 py-5 flex flex-col gap-1">
+            <div className="max-w-[var(--content-max-width)] mx-auto px-6 py-6 flex flex-col gap-1">
               {navLinks.map(({ href, label }) => (
                 <Link
                   key={href}

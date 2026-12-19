@@ -29,10 +29,18 @@ export default function LenisProvider({ children }: { children: React.ReactNode 
   }, []);
 
   useEffect(() => {
-    // Scroll to top instantly on route change
-    if (lenisRef.current) {
-      lenisRef.current.scrollTo(0, { immediate: true });
+    if (!lenisRef.current) return;
+    const hash = window.location.hash;
+    if (hash) {
+      const target = document.querySelector(hash);
+      if (target instanceof HTMLElement) {
+        requestAnimationFrame(() => {
+          lenisRef.current?.scrollTo(target, { immediate: true });
+        });
+        return;
+      }
     }
+    lenisRef.current.scrollTo(0, { immediate: true });
   }, [pathname]);
 
   return <>{children}</>;

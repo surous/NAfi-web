@@ -35,8 +35,8 @@ export default function ProductsSection() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {/* GULBETOPS */}
-          <FadeInView delay={0.04}>
-            <div className="relative overflow-hidden rounded-2xl bg-[#0D1310] border border-[var(--color-border)] p-8 sm:p-10 flex flex-col justify-between min-h-[256px] hover:border-[var(--color-border-brand)] transition-colors duration-200 h-full">
+          <FadeInView delay={0.04} className="h-full">
+            <div className="relative overflow-hidden rounded-2xl bg-[#0D1310] border border-[var(--color-border)] p-8 sm:p-10 flex flex-col min-h-[268px] hover:border-[var(--color-border-brand)] transition-colors duration-200 h-full">
               <div
                 className="absolute inset-0 pointer-events-none"
                 aria-hidden="true"
@@ -53,17 +53,17 @@ export default function ProductsSection() {
                 </span>
               </div>
 
-              <div className="relative z-10 mt-10">
+              <div className="relative z-10 mt-10 flex-1 flex flex-col">
                 <h3 className="text-2xl sm:text-3xl font-extrabold font-heading tracking-tight text-[var(--color-text-primary)] mb-2.5">
                   GULBETOPS
                 </h3>
-                <p className="text-sm text-[var(--color-text-secondary)] font-body leading-relaxed mb-5 max-w-md">
+                <p className="text-sm text-[var(--color-text-secondary)] font-body leading-relaxed mb-6 max-w-md">
                   Gym management for memberships, check-ins, renewals, and
                   revenue.
                 </p>
                 <Link
                   href="/services#gulbetops"
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold font-body text-[var(--color-brand)] hover:text-[var(--color-accent)] transition-colors"
+                  className="mt-auto inline-flex items-center gap-1.5 text-xs font-semibold font-body text-[var(--color-brand)] hover:text-[var(--color-accent)] transition-colors w-fit"
                 >
                   Learn More
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -73,8 +73,8 @@ export default function ProductsSection() {
           </FadeInView>
 
           {/* EDUCORE */}
-          <FadeInView delay={0.08}>
-            <div className="relative overflow-hidden rounded-2xl bg-[#0D1310] border border-[var(--color-border)] p-8 sm:p-10 flex flex-col justify-between min-h-[256px] hover:border-white/20 transition-colors duration-200 h-full">
+          <FadeInView delay={0.08} className="h-full">
+            <div className="relative overflow-hidden rounded-2xl bg-[#0D1310] border border-[var(--color-border)] p-8 sm:p-10 flex flex-col min-h-[268px] hover:border-white/20 transition-colors duration-200 h-full">
               <div
                 className="absolute inset-0 pointer-events-none"
                 aria-hidden="true"
@@ -91,18 +91,18 @@ export default function ProductsSection() {
                 </span>
               </div>
 
-              <div className="relative z-10 mt-10">
+              <div className="relative z-10 mt-10 flex-1 flex flex-col">
                 <h3 className="text-2xl sm:text-3xl font-extrabold font-heading tracking-tight text-[var(--color-text-primary)] mb-2.5">
                   EDUCORE
                 </h3>
-                <p className="text-sm text-[var(--color-text-secondary)] font-body leading-relaxed mb-5 max-w-md">
+                <p className="text-sm text-[var(--color-text-secondary)] font-body leading-relaxed mb-6 max-w-md">
                   School platform for attendance, grading, fees, and parent
                   updates.
                 </p>
                 <Link
                   href="/#contact"
                   onClick={handleRequestEducoreDemo}
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold font-body text-[#5EEAD4] hover:text-white transition-colors"
+                  className="mt-auto inline-flex items-center gap-1.5 text-xs font-semibold font-body text-[#5EEAD4] hover:text-white transition-colors w-fit"
                 >
                   Request Demo
                   <ArrowRight className="w-3.5 h-3.5" />

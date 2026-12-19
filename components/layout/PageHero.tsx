@@ -42,7 +42,7 @@ export default function PageHero({
         )}
 
         <FadeInView delay={0.1}>
-          <h1 className="text-4xl md:text-6xl font-extrabold font-heading text-[var(--color-text-primary)] tracking-tight leading-[1.1] mb-6 max-w-4xl mx-auto">
+          <h1 className="text-4xl md:text-6xl font-extrabold font-heading text-[var(--color-text-primary)] tracking-tight leading-[1.1] mb-6 max-w-4xl mx-auto text-balance">
             {headline}
           </h1>
         </FadeInView>

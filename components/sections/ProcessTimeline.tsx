@@ -30,20 +30,20 @@ export default function ProcessTimeline() {
               return (
                 <FadeInView
                   key={step.num}
-                  direction={isEven ? "left" : "right"}
-                  delay={idx * 0.07}
+                  direction="up"
+                  delay={idx * 0.05}
                 >
                   <div
-                    className={`relative flex flex-col md:flex-row items-center gap-6 ${
+                    className={`relative flex flex-col md:flex-row items-center ${
                       isEven ? "md:flex-row" : "md:flex-row-reverse"
                     }`}
                   >
                     {/* Content */}
-                    <div className={`flex-1 ${isEven ? "md:text-right md:pr-12" : "md:text-left md:pl-12"}`}>
+                    <div className={`w-full md:w-1/2 ${isEven ? "md:text-right md:pr-12" : "md:text-left md:pl-12"}`}>
                       <div
-                        className={`bg-[var(--color-bg-elevated)] border border-[var(--color-border)] rounded-[var(--radius-md)] p-6 hover:border-[var(--color-border-brand)] transition-colors duration-300 ${
-                          isEven ? "md:ml-auto" : ""
-                        } max-w-md ${isEven ? "md:ml-auto" : "md:mr-auto"}`}
+                        className={`bg-[var(--color-bg-elevated)] border border-[var(--color-border)] rounded-[var(--radius-md)] p-6 hover:border-[var(--color-border-brand)] transition-colors duration-300 max-w-md ${
+                          isEven ? "md:ml-auto" : "md:mr-auto"
+                        }`}
                       >
                         <span className="text-xs font-mono text-[var(--color-brand)] uppercase tracking-widest mb-2 block">
                           Step {step.num}
@@ -57,12 +57,12 @@ export default function ProcessTimeline() {
                       </div>
                     </div>
 
-                    {/* Number bubble — center marker */}
-                    <div className="relative z-10 w-10 h-10 rounded-full bg-[var(--color-brand)] flex items-center justify-center shrink-0 shadow-lg">
-                      <span className="text-xs font-bold font-mono text-white">{step.num}</span>
+                    {/* Number bubble — centered directly on vertical line */}
+                    <div className="my-3 md:my-0 md:absolute md:left-1/2 md:-translate-x-1/2 z-10 w-10 h-10 rounded-full bg-[var(--color-brand)] flex items-center justify-center shrink-0 shadow-lg">
+                      <span className="text-xs font-bold font-mono text-[#090D0B]">{step.num}</span>
                     </div>
 
-                    <div className="flex-1 hidden md:block" />
+                    <div className="hidden md:block md:w-1/2" />
                   </div>
                 </FadeInView>
               );
