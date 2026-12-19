@@ -40,14 +40,6 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://nafisolutions.com.et",
     siteName: "NAFI Solutions",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "NAFI Solutions",
-      },
-    ],
   },
 };
 

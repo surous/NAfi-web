@@ -37,7 +37,7 @@ export default function StaggerContainer({
       variants={containerVariants}
       initial="hidden"
       whileInView="show"
-      viewport={{ once: true, margin: "-80px" }}
+      viewport={{ once: true, amount: "some" }}
     >
       {children}
     </motion.div>

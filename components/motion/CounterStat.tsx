@@ -17,7 +17,7 @@ export default function CounterStat({
   const elementRef = useRef<HTMLSpanElement>(null);
   const motionValue = useMotionValue(0);
   const springValue = useSpring(motionValue, { stiffness: 60, damping: 20 });
-  const isInView = useInView(elementRef, { once: true, margin: "-100px" });
+  const isInView = useInView(elementRef, { once: true, amount: "some" });
 
   useEffect(() => {
     if (isInView) {
