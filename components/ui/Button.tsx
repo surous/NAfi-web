@@ -23,7 +23,7 @@ export default function Button({
 
   const variants = {
     primary:
-      "bg-[var(--color-brand)] text-[var(--color-text-primary)] hover:bg-[#3d6de5]",
+      "bg-[var(--color-brand)] text-[#090D0B] hover:bg-[#1EB07B]",
     secondary:
       "bg-[var(--color-bg-surface)] text-[var(--color-text-primary)] border border-[var(--color-border-strong)] hover:bg-[var(--color-bg-elevated)]",
     ghost:

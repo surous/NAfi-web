@@ -14,9 +14,9 @@ export default function Badge({
 }: BadgeProps) {
   const variants = {
     brand:
-      "bg-[rgba(79,126,247,0.1)] text-[var(--color-brand)] border border-[var(--color-border-brand)]",
+      "bg-[rgba(34,197,139,0.1)] text-[var(--color-brand)] border border-[var(--color-border-brand)]",
     accent:
-      "bg-[rgba(124,92,252,0.12)] text-[var(--color-accent)] border border-[rgba(124,92,252,0.25)]",
+      "bg-[rgba(52,211,153,0.12)] text-[var(--color-accent)] border border-[rgba(52,211,153,0.25)]",
   };
 
   return (

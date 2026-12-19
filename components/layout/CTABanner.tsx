@@ -28,13 +28,13 @@ export default function CTABanner({
         aria-hidden="true"
         style={{
           background:
-            "radial-gradient(ellipse 60% 80% at 50% 50%, rgba(79,126,247,0.08) 0%, transparent 70%)",
+            "radial-gradient(ellipse 60% 80% at 50% 50%, rgba(34,197,139,0.09) 0%, transparent 70%)",
         }}
       />
 
       <div className="max-w-[var(--content-max-width)] mx-auto px-6 relative z-10">
         <div className="bg-[var(--color-bg-surface)] border border-[var(--color-border-brand)] rounded-[var(--radius-lg)] p-10 md:p-16 text-center"
-          style={{ boxShadow: "0 0 80px rgba(79,126,247,0.06)" }}
+          style={{ boxShadow: "0 0 80px rgba(34,197,139,0.06)" }}
         >
           <FadeInView>
             <h2 className="text-3xl md:text-5xl font-extrabold font-heading text-[var(--color-text-primary)] tracking-tight leading-[1.15] mb-4">

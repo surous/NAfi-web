@@ -1,56 +1,38 @@
 import React from "react";
-import Link from "next/link";
-import { Star, ArrowRight } from "lucide-react";
 import FadeInView from "@/components/motion/FadeInView";
 
 export default function TestimonialTeaser() {
   return (
-    <section className="py-24 bg-[var(--color-bg-page)]">
+    <section className="bg-[var(--color-bg-light)] text-[var(--color-text-dark)] py-20 md:py-24">
       <div className="max-w-[var(--content-max-width)] mx-auto px-6">
         <FadeInView>
-          <div
-            className="relative rounded-[var(--radius-lg)] border border-[var(--color-border-brand)] bg-[var(--color-bg-surface)] p-10 md:p-16 text-center overflow-hidden"
-            style={{ boxShadow: "0 0 60px rgba(79,126,247,0.06)" }}
-          >
-            {/* Glow backdrop */}
-            <div
-              className="absolute inset-0 pointer-events-none"
+          <div className="max-w-3xl">
+            <svg
+              width="28"
+              height="22"
+              viewBox="0 0 28 22"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              className="text-[var(--color-brand-dark)] mb-6"
               aria-hidden="true"
-              style={{
-                background:
-                  "radial-gradient(ellipse 60% 40% at 50% 0%, rgba(79,126,247,0.06) 0%, transparent 70%)",
-              }}
-            />
+            >
+              <path
+                d="M11.6 0H5.2L0 11.2V22H10.4V11.2H5.6L11.6 0ZM27.6 0H21.2L16 11.2V22H26.4V11.2H21.6L27.6 0Z"
+                fill="currentColor"
+              />
+            </svg>
 
-            <div className="relative z-10">
-              {/* Stars */}
-              <div className="flex justify-center gap-1 mb-6">
-                {Array.from({ length: 5 }).map((_, i) => (
-                  <Star
-                    key={i}
-                    className="w-5 h-5 fill-[var(--color-warning)] text-[var(--color-warning)]"
-                  />
-                ))}
-              </div>
+            <blockquote className="text-2xl sm:text-3xl font-bold font-heading leading-[1.3] tracking-tight text-[var(--color-text-dark)] mb-6">
+              NAFI Solutions elevated Extreme Gym with a modern digital platform
+              and streamlined our day-to-day operations.
+            </blockquote>
 
-              {/* Quote */}
-              <blockquote className="text-xl md:text-2xl font-heading font-semibold text-[var(--color-text-primary)] leading-[1.4] max-w-3xl mx-auto mb-8 italic">
-                &ldquo;Nafi Solutions elevated Extreme Gym with a modern digital platform and streamlined our day-to-day operations. Their team gave our brand the exact dedication and quality we were looking for.&rdquo;
-              </blockquote>
-
-              {/* Attribution */}
-              <p className="text-sm text-[var(--color-text-secondary)] font-body font-medium mb-8">
-                — Management Team, Extreme Gym
-              </p>
-
-              {/* Link */}
-              <Link
-                href="/testimonials"
-                className="inline-flex items-center gap-2 text-[var(--color-brand)] font-body text-sm font-semibold hover:gap-3 transition-all duration-200"
-              >
-                Read all reviews
-                <ArrowRight className="w-4 h-4" />
-              </Link>
+            <div className="flex items-center gap-3 text-xs sm:text-sm font-semibold font-body text-[#3C4640]">
+              <span
+                className="w-4 h-px bg-[var(--color-brand-dark)]"
+                aria-hidden="true"
+              />
+              <span>Extreme Gym</span>
             </div>
           </div>
         </FadeInView>

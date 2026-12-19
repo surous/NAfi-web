@@ -43,7 +43,7 @@ export default function ValuesSection() {
           {values.map(({ Icon, title, body }) => (
             <motion.div key={title} variants={staggerItemVariants}>
               <Card className="flex flex-col items-start p-8 h-full hover:border-[var(--color-border-brand)]">
-                <div className="w-12 h-12 rounded-[var(--radius-sm)] bg-[rgba(79,126,247,0.06)] border border-[var(--color-border-brand)] flex items-center justify-center text-[var(--color-brand)] mb-6">
+                <div className="w-12 h-12 rounded-[var(--radius-sm)] bg-[rgba(34,197,139,0.08)] border border-[var(--color-border-brand)] flex items-center justify-center text-[var(--color-brand)] mb-6">
                   <Icon className="w-5 h-5" />
                 </div>
                 <h3 className="text-base font-bold font-heading text-[var(--color-text-primary)] mb-2">

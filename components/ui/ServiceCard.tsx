@@ -22,7 +22,7 @@ export default function ServiceCard({
 
   return (
     <Card className="flex flex-col h-full hover:border-[var(--color-border-brand)] p-8">
-      <div className="w-12 h-12 rounded-[var(--radius-sm)] bg-[rgba(79,126,247,0.06)] border border-[var(--color-border-brand)] flex items-center justify-center text-[var(--color-brand)] mb-6">
+      <div className="w-12 h-12 rounded-[var(--radius-sm)] bg-[rgba(34,197,139,0.08)] border border-[var(--color-border-brand)] flex items-center justify-center text-[var(--color-brand)] mb-6">
         <IconComponent className="w-6 h-6" />
       </div>
 

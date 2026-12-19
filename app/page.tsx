@@ -1,21 +1,18 @@
 import type { Metadata } from "next";
 import HeroSection from "@/components/sections/HeroSection";
-import TrustedByStrip from "@/components/sections/TrustedByStrip";
-import StatsSection from "@/components/sections/StatsSection";
-import ServicesGrid from "@/components/sections/ServicesGrid";
-import WhyNafi from "@/components/sections/WhyNafi";
+import HomeAboutAndServices from "@/components/sections/HomeAboutAndServices";
+import ProductsSection from "@/components/sections/ProductsSection";
 import TestimonialTeaser from "@/components/sections/TestimonialTeaser";
-import CTABanner from "@/components/layout/CTABanner";
+import HomeContactSection from "@/components/sections/HomeContactSection";
 
 export const metadata: Metadata = {
-  title: "NAFI Solutions — Smart Digital Solutions for Modern Businesses",
+  title: "NAFI Solutions — Clean, Dependable Software for Modern Businesses",
   description:
-    "NAFI Solutions builds custom websites, mobile apps, and enterprise software that help businesses in Ethiopia grow, operate efficiently, and embrace digital transformation.",
+    "NAFI Solutions builds custom websites, mobile apps, and business platforms — including GULBETOPS and EDUCORE — in Adama, Ethiopia.",
   openGraph: {
-    title: "NAFI Solutions — Smart Digital Solutions for Modern Businesses",
+    title: "NAFI Solutions — Clean, Dependable Software for Modern Businesses",
     description:
-      "NAFI Solutions builds custom websites, mobile apps, and enterprise software that help businesses in Ethiopia grow.",
-    images: [{ url: "/og-image.png", width: 1200, height: 630 }],
+      "Custom websites, mobile apps, GULBETOPS, and EDUCORE built in Adama, Ethiopia.",
   },
 };
 
@@ -23,27 +20,28 @@ export default function HomePage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "NAFI Solutions",
-    "url": "https://nafisolutions.com.et",
-    "logo": "https://nafisolutions.com.et/logo.png",
-    "contactPoint": {
+    name: "NAFI Solutions",
+    url: "https://nafisolutions.com.et",
+    logo: "https://nafisolutions.com.et/icon.png",
+    contactPoint: {
       "@type": "ContactPoint",
-      "telephone": "+251968876088",
-      "contactType": "customer service",
-      "areaServed": "ET",
-      "availableLanguage": ["English", "Amharic"]
+      telephone: "+251959360016",
+      contactType: "customer service",
+      areaServed: "ET",
+      availableLanguage: ["English", "Amharic"],
     },
-    "address": {
+    address: {
       "@type": "PostalAddress",
-      "addressLocality": "Adama",
-      "addressCountry": "ET"
+      addressLocality: "Adama",
+      addressCountry: "ET",
     },
-    "sameAs": [
+    sameAs: [
       "https://linkedin.com/company/nafi-solutions",
       "https://instagram.com/nafisolutions",
-      "https://t.me/nafisolutions"
+      "https://t.me/NafiSolutions",
     ],
-    "description": "NAFI Solutions builds custom websites, mobile apps, and enterprise software that help businesses in Ethiopia grow, operate efficiently, and embrace digital transformation."
+    description:
+      "NAFI Solutions builds custom websites, mobile apps, and business platforms — including GULBETOPS and EDUCORE — in Adama, Ethiopia.",
   };
 
   return (
@@ -53,19 +51,10 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <HeroSection />
-      <TrustedByStrip />
-      <StatsSection />
-      <ServicesGrid />
-      <WhyNafi />
+      <HomeAboutAndServices />
+      <ProductsSection />
       <TestimonialTeaser />
-      <CTABanner
-        headline="Ready to Build Something Amazing?"
-        subtext="Whether you're launching a new product or modernizing your existing systems — we're here to help."
-        primaryLabel="Get a Free Consultation"
-        primaryHref="/contact"
-        secondaryLabel="View Our Work"
-        secondaryHref="/services"
-      />
+      <HomeContactSection />
     </>
   );
 }

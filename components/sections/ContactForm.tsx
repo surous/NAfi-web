@@ -116,23 +116,27 @@ export default function ContactForm() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-x-6">
               <Input
                 label="Full Name *"
+                autoComplete="name"
                 error={errors.name?.message}
                 {...register("name")}
               />
               <Input
                 label="Company Name (optional)"
+                autoComplete="organization"
                 error={errors.company?.message}
                 {...register("company")}
               />
               <Input
                 label="Email Address *"
                 type="email"
+                autoComplete="email"
                 error={errors.email?.message}
                 {...register("email")}
               />
               <Input
                 label="Phone Number (optional)"
                 type="tel"
+                autoComplete="tel"
                 error={errors.phone?.message}
                 {...register("phone")}
               />

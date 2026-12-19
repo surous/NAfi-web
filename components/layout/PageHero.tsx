@@ -28,14 +28,14 @@ export default function PageHero({
         aria-hidden="true"
         style={{
           background:
-            "radial-gradient(ellipse 80% 50% at 50% 0%, rgba(79,126,247,0.06) 0%, transparent 70%)",
+            "radial-gradient(ellipse 80% 50% at 50% 0%, rgba(34,197,139,0.08) 0%, transparent 70%)",
         }}
       />
 
       <div className="max-w-[var(--content-max-width)] mx-auto px-6 text-center relative z-10">
         {badge && (
           <FadeInView delay={0}>
-            <span className="inline-flex items-center px-3 py-1 text-xs font-medium uppercase tracking-wider rounded-full font-mono bg-[rgba(79,126,247,0.1)] text-[var(--color-brand)] border border-[var(--color-border-brand)] mb-6">
+            <span className="inline-flex items-center px-3 py-1 text-xs font-medium uppercase tracking-wider rounded-full font-mono bg-[rgba(34,197,139,0.1)] text-[var(--color-brand)] border border-[var(--color-border-brand)] mb-6">
               {badge}
             </span>
           </FadeInView>
